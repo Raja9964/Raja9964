@@ -85,21 +85,25 @@ Playwright + TypeScript test framework: page objects, typed fixtures, UI and API
 <sub><b>Playwright · TypeScript · GitHub Actions</b></sub><br>
 <a href="https://raja9964.github.io/Pagewright/"><b>▶ Live test report</b></a> · <a href="https://github.com/Raja9964/Pagewright">View code</a>
 </td>
-<td width="50%" valign="middle" align="center">
+<td width="50%" valign="top">
+<a href="https://github.com/Raja9964/VitalScan"><img src="assets/projects/vitalscan.jpg" width="100%" alt="VitalScan in-browser disease screening demo"></a>
 
-### 🌐 [raja9964.github.io](https://raja9964.github.io)
-Experience, publications, certifications<br>and every project in one place.
-
+**[VitalScan](https://github.com/Raja9964/VitalScan)** [![CI](https://github.com/Raja9964/VitalScan/actions/workflows/ci.yml/badge.svg)](https://github.com/Raja9964/VitalScan/actions/workflows/ci.yml)<br>
+Code for our IEEE ICISC 2025 paper: heart, kidney, retinal and pneumonia screening models (scikit-learn + MobileNetV2) exported to ONNX and run in the browser.<br>
+<sub><b>Python · scikit-learn · TensorFlow · ONNX · Flask</b></sub><br>
+<a href="https://raja9964.github.io/VitalScan/"><b>▶ Live demo</b></a> · <a href="https://github.com/Raja9964/VitalScan">View code</a>
 </td>
 </tr>
 </table>
+
+<p align="center">🌐 <a href="https://raja9964.github.io"><b>raja9964.github.io</b></a>: experience, publications, certifications and every project in one place.</p>
 
 ## Publications
 
 | Paper | Venue |
 |---|---|
 | **[SeniorConnect: A Voice-Enabled Mobile Platform with Regional Language Support for Elderly Well-Being and Government Scheme Advisory Across India](https://ieeexplore.ieee.org/document/11602809)**<br><sub>DOI [10.1109/ICEMCSI67638.2026.11602809](https://doi.org/10.1109/ICEMCSI67638.2026.11602809)</sub> | IEEE ICEMCSI 2026<br><sub>Bengaluru · Jun 2026</sub> |
-| **[Multi-Disease Detection Using Hybrid Models and Transfer Learning: Cardiovascular, Pulmonary, Retinal and Renal](https://ieeexplore.ieee.org/document/11188016)**<br><sub>Kidney 98.75% · Pulmonary 91.00% · Cardiovascular 86.41% · Retinopathy 85.54% accuracy · DOI [10.1109/ICISC65841.2025.11188016](https://doi.org/10.1109/ICISC65841.2025.11188016)</sub> | IEEE ICISC 2025<br><sub>Coimbatore · Aug 2025</sub> |
+| **[Multi-Disease Detection Using Hybrid Models and Transfer Learning: Cardiovascular, Pulmonary, Retinal and Renal](https://ieeexplore.ieee.org/document/11188016)**<br><sub>Kidney 98.75% · Pulmonary 91.00% · Cardiovascular 86.41% · Retinopathy 85.54% accuracy · DOI [10.1109/ICISC65841.2025.11188016](https://doi.org/10.1109/ICISC65841.2025.11188016) · [Code](https://github.com/Raja9964/VitalScan)</sub> | IEEE ICISC 2025<br><sub>Coimbatore · Aug 2025</sub> |
 
 ## Certifications
 
